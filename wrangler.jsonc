@@ -1,0 +1,10 @@
+{
+  "name": "juiced-web-port1",
+  "compatibility_date": "2025-04-01",
+  "assets": {
+    "directory": "./public"
+  },
+  "build": {
+    "command": "mkdir -p public && cp index.html public/index.html"
+  }
+}
